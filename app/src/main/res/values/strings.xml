@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PureShield</string>
+    <string name="accessibility_service_description">Blocks adult websites across all browsers and protects PureShield settings from unauthorized tampering.</string>
+</resources>
